@@ -1,0 +1,6 @@
+model,macro_f1,std
+Logistic Regression,0.976,0.0032
+Linear SVM,0.9751,0.008
+Naive Bayes,0.9701,0.0074
+KNN (cosine),0.9349,0.0154
+Decision Tree,0.7977,0.014
